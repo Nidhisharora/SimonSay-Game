@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="hero-text">Simon Says</h1>
+    <div class="score-board">
+        <div class="score-item">
+            <div class="score-label">Level</div>
+            <div class="score-value" id="level">0</div>
+        </div>
+        <div class="score-item">
+            <div class="score-label">HighScore</div>
+            <div class="score-value" id="highScore">0</div>
+        </div>
+    </div>
+    <h3 class="play">Press start to play the game</h3>
+    <div id="btn">
+        <button class="startBtn">Start</button>
+        <button class="rule">Rules</button>
+    </div>
+    <div class="rules-box ">
+        <div class="rules-content">
+            <h2>Game Rules</h2>
+            <ul>
+                <li>Watch the sequence carefully.</li>
+                <li>Repeat the sequence by clicking colors.</li>
+                <li>Each level adds one more step.</li>
+                <li>Wrong click → Game Over.</li>
+            </ul>
+            <button class="closeRules">Close</button>
+        </div>
+    </div>
+    <div class="btn-container">
+        <div class="one">
+            <div class="btn red" id="red"></div>
+            <div class="btn blue" id="blue"></div>
+        </div>
+        <div class="two">
+            <div class="btn green" id="green"></div>
+            <div class="btn yellow" id="yellow"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
